@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ananya's Picks — shop the looks from my reels</title>
+<meta name="description" content="Every outfit from Ananya's reels in one place. Type the look number from the video and buy it on Amazon.">
+<meta name="theme-color" content="#1e2a5a">
+<meta property="og:title" content="Ananya's Picks">
+<meta property="og:description" content="Shop the looks from my reels.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="ring"><div class="avatar" id="avatar"></div></div>
+    <h1 id="name"></h1>
+    <p class="handle" id="handle"></p>
+    <p class="bio" id="bio"></p>
+
+    <label class="finder" for="q">
+      <span class="finder-label">Look no.</span>
+      <input id="q" type="search" inputmode="search" autocomplete="off"
+             placeholder="Type the number from the reel" aria-describedby="finder-help">
+    </label>
+    <p class="finder-help" id="finder-help">Or search by item, colour or brand.</p>
+
+    <nav class="socials" id="socials" aria-label="Ananya on social media"></nav>
+  </div>
+</header>
+
+<main class="shop">
+  <div class="shop-bar">
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer class="foot">
+  <p>As an Amazon Associate I earn from qualifying purchases. Price and stock are shown on Amazon.</p>
+  <p id="ai-note"></p>
+</footer>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+  <div class="sheet-body">
+    <button class="sheet-close" type="button" id="sheet-close" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="sheet-media" id="sheet-media"></div>
+    <div class="sheet-info">
+      <p class="sheet-brand" id="sheet-brand"></p>
+      <h2 id="sheet-title"></h2>
+      <p class="sheet-colour" id="sheet-colour"></p>
+      <div class="swatches swatches-lg" id="sheet-swatches" role="group" aria-label="Choose a colour"></div>
+      <a class="buy buy-lg" id="sheet-buy" target="_blank" rel="sponsored nofollow noopener">Buy on Amazon</a>
+      <button class="share" type="button" id="sheet-share">Share this look</button>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
